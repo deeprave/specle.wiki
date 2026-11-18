@@ -1,4 +1,3 @@
-# Home
 Welcome to the Specle wiki!
 
 Specle is a set of AI-agent skills for lightweight, spec-driven development. It provides a practical way to describe a focused change, work through it with an agent, and keep the resulting work clear and reviewable—without adding unnecessary process.
