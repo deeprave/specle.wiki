@@ -1,6 +1,6 @@
 Welcome to the Specle wiki!
 
-Specle is a set of AI-agent skills for lightweight, spec-driven development. It provides a practical way to describe a focused change, work through it with an agent, and keep the resulting work clear and reviewable—without adding unnecessary process.
+Specle is a set of AI-agent skills for lightweight, spec-driven development. It provides a practical way to describe a focused change, work through it with an agent, and keep the resulting work clear and reviewable—without adding any unnecessary process.
 
 ## What’s included
 
@@ -18,4 +18,4 @@ See [LIFECYCLE.md](https://github.com/deeprave/specle/blob/main/LIFECYCLE.md) fo
 
 ## Skill inventory
 
-In this repository, `src/specle/skills/` is the canonical inventory of reusable skill blueprints. Each blueprint declares a human-facing `specle_group`, concise `description`, detailed `usage`, and its direct `requires` dependencies in frontmatter. Any skill with `specle_group` is considered to be part of the Specle skill inventory.
+In this repository, `src/specle/blueprints/skills/` is the canonical inventory of reusable skill blueprints. Each blueprint declares a human-facing `specle_group`, concise `description`, detailed `usage`, and its direct `requires` dependencies in frontmatter. Any skill with `specle_group` is considered to be part of the Specle skill inventory.
