@@ -4,6 +4,7 @@ Completed Specle changes are listed here as human-readable summaries.
 
 ## Changes
 
+- 2026-11-19 — [Decision-gated workflow progression](add-decision-gated-progression)
 - 2026-11-18 — [Delivery policy and completion workflow](add-delivery-policy)
 - 2026-11-18 — [Initialise the complete Specle skill distribution](specle-cli-init)
 - 2026-11-17 — [Establish Specle skill blueprints](add-skill-blueprints)
