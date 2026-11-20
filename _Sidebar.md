@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Changelog](Changelog)
+  - [Versioned JSON contracts](versioned-json-schemas)
   - [Adopt StrictYAML frontmatter](adopt-strictyaml-frontmatter)
   - [Decision-gated workflow progression](add-decision-gated-progression)
   - [Delivery policy and completion workflow](add-delivery-policy)
