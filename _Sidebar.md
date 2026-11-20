@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Changelog](Changelog)
+  - [Restructure Specle spec state](restructure-spec-state)
   - [Versioned JSON contracts](versioned-json-schemas)
   - [Adopt StrictYAML frontmatter](adopt-strictyaml-frontmatter)
   - [Decision-gated workflow progression](add-decision-gated-progression)
