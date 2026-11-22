@@ -5,6 +5,7 @@ Completed Specle changes are listed here as human-readable summaries.
 ## Changes
 
 - 2026-11-23 — [Improve definition and build alignment](enhance-define-skill)
+- 2026-11-22 — [Add Specle update](add-specle-update)
 - 2026-11-21 — [Add blueprint manifest](add-specle-manifest)
 - 2026-11-20 — [Restructure Specle spec state](restructure-spec-state)
 - 2026-11-20 — [Versioned JSON contracts](versioned-json-schemas)
