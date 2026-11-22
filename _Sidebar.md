@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Changelog](Changelog)
   - [Improve definition and build alignment](enhance-define-skill)
+  - [Add blueprint manifest](add-specle-manifest)
   - [Restructure Specle spec state](restructure-spec-state)
   - [Versioned JSON contracts](versioned-json-schemas)
   - [Adopt StrictYAML frontmatter](adopt-strictyaml-frontmatter)
