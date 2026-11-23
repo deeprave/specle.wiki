@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Changelog](Changelog)
+  - [Add wrapup skill](add-wrapup-skill)
   - [Improve definition and build alignment](enhance-define-skill)
   - [Add Specle update](add-specle-update)
   - [Add blueprint manifest](add-specle-manifest)
